@@ -88,7 +88,7 @@ def recommend_books(
             row["title"],
             query_book["genres"],
             row["genres"],
-            prefer_popular, max_popularity
+            max_popularity, prefer_popular
         )
 
         scored.append((idx, score))
